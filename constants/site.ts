@@ -8,8 +8,8 @@ export const siteConfig = {
   description: "Muhammad Zeeshan is a Flutter developer and Computer Science student in Lahore, Pakistan, building mobile apps with Dart and Firebase and expanding into web development.",
   url: "https://zeeshanxbuilds.vercel.app",
   ogImage: "/og-image.png",
-  email: "zeeshanxbuilds@gmail.com",
-  jobTitle: "Flutter Developer",
+  email: "contact@zeeshanxbuilds.tech",
+  jobTitle: "Creative Problem Solver",
   location: "Lahore, Pakistan",
   socialProfiles: {
     github: "https://github.com/zeeshanxbuilds",
