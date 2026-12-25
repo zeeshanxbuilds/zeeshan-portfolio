@@ -1,15 +1,15 @@
 import type { NavItem, SocialLink } from "@/types/social";
 
 export const siteConfig = {
-  name: "Muhammad Zeeshan",
-  fullName: "Muhammad Zeeshan",
-  handle: "zeeshanxbuilds",
+  name: "Zeeshan Butt",
+  fullName: "Zeeshan Butt",
+  handle: "👀 zeeshanxbuilds",
   title: "Muhammad Zeeshan | Flutter Developer & CS Student",
   description: "Muhammad Zeeshan is a Flutter developer and Computer Science student in Lahore, Pakistan, building mobile apps with Dart and Firebase and expanding into web development.",
   url: "https://zeeshanxbuilds.vercel.app",
   ogImage: "/og-image.png",
   email: "contact@zeeshanxbuilds.tech",
-  jobTitle: "Creative Problem Solver",
+  jobTitle: "Creative Problem Solver & Innovator",
   location: "Lahore, Pakistan",
   socialProfiles: {
     github: "https://github.com/zeeshanxbuilds",

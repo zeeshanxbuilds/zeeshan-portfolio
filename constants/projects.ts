@@ -3,7 +3,7 @@ import type { Project } from "@/types/project";
 export const projects: Project[] = [
   {
     slug: "nakhra-store",
-    logo: "/assets/projects/bookstore.svg",
+    logo: "/assets/projects/nakhra_logo_1.png",
     title: "Nakhra Store",
     subtitle: "Store for books",
     description: "A Flutter bookstore application with Firebase authentication and real-time inventory updates, built to keep cloud data in sync across devices.",
@@ -19,7 +19,7 @@ export const projects: Project[] = [
   },
   {
     slug: "orienta-notes",
-    logo: "/assets/projects/cloud-notes.svg",
+    logo: "/assets/projects/orienta_notes_icon.png",
     title: "Orienta Notes",
     subtitle: "Notes that stay in sync",
     description: "A Flutter productivity app with cross-device synchronization and Cloudinary image hosting, designed around a simple, minimal interface.",
@@ -35,7 +35,7 @@ export const projects: Project[] = [
   },
   {
     slug: "zeeshan-utils",
-    logo: "/assets/projects/zeeshan-utils.svg",
+    logo: "/assets/projects/zeeshan-utils-mark.svg",
     title: "Zeeshan Utils",
     subtitle: "A Windows utility for apps, tweaks and fixes",
     description: "A Windows utility for installing programs, applying tweaks and fixing common problems, forked from Chris Titus Tech's WinUtil (MIT license).",
@@ -43,13 +43,13 @@ export const projects: Project[] = [
     features: [
       "Install common programs in bulk through winget.",
       "Apply system tweaks and fix common Windows problems from one interface.",
-      "Open PowerShell as administrator and run: irm https://zeeshanxbuilds.vercel.app/utils | iex",
+      "Open PowerShell as administrator and run: irm https://zeeshanxbuilds.tech/utils | iex",
       "Forked from ChrisTitusTech/winutil, used under the MIT license.",
     ],
     category: "Windows Utility",
-    command: "irm https://zeeshanxbuilds.vercel.app/utils | iex",
+    command: "irm https://zeeshanxbuilds.tech/utils | iex",
     commandInstruction: "Open PowerShell as administrator and run:",
-    githubUrl: "https://github.com/zeeshanxbuilds/zeeshan-utils",
+    githubUrl: "https://github.com/zeeshanxbuilds/zeeshan-utils/tree/rebrand",
     featured: false,
   },
 ];

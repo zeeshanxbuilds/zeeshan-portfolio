@@ -15,8 +15,10 @@ export function ContactSection() {
     <section id="contact" className="scroll-mt-20 py-16">
       <SectionHeader label="Contact" title="Get in Touch" />
       <p className="max-w-[48ch] text-sm leading-relaxed text-muted-foreground">
-        Have a mobile app in mind or a project we could work on together? I&apos;m open to development opportunities and collaborations. Let&apos;s talk about what you&apos;re building.
-      </p>
+        Building something? I’m open to mobile app projects, dev work, and collaborations.
+         Let’s talk.
+        
+        </p>
       <a href={`mailto:${siteConfig.email}`} className="mt-4 inline-block text-sm underline decoration-border underline-offset-4 hover:decoration-foreground">{siteConfig.email}</a>
       <div className="mt-6 flex w-fit max-w-full flex-wrap items-center gap-1 text-zinc-500 sm:gap-1.5 dark:text-zinc-400" role="group" aria-label="Social profiles and CV">
         {socialLinks.map((link) => (
